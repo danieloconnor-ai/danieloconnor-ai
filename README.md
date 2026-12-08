@@ -17,3 +17,5 @@ Publish an end-of-day handover as a supervisor, then view it as the client. The 
 Both demos use fictional records. If your team is re-entering the same job details across several systems, tell me where that happens.
 
 [Discuss a project with HELIX](https://helixlondon.co.uk/contact/) · [Connect on LinkedIn](https://www.linkedin.com/in/daniel-pristinecarpet/)
+
+[Contributor setup and verification](CONTRIBUTING.md)
