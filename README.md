@@ -28,4 +28,4 @@ Sign off the last of three sites, open a client charge and trace it back to comp
 
 All the demos use fictional records. If your team is re-entering the same job details across several systems, tell me where that happens.
 
-[Discuss a project with HELIX](https://helixlondon.co.uk/contact/) · [Connect on LinkedIn](https://www.linkedin.com/in/daniel-pristinecarpet/)
+[Discuss a project with HELIX](https://helixlondon.co.uk/contact/) · [Connect on LinkedIn](https://www.linkedin.com/in/danieloconnor-ai/)
