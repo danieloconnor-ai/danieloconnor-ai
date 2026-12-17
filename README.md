@@ -1,31 +1,30 @@
 # Daniel O’Connor
 
-I run Pristine Carpet Solutions in London. I built the workflow our team uses to turn site surveys into quotes and show clients which areas we cleaned each day. Through HELIX London I build websites, CRM dashboards and bespoke operating systems for a small number of service businesses.
+I run Pristine Carpet Solutions in London and founded [HELIX London](https://helixlondon.co.uk/). On an overnight clean, a client needs to know which rooms can reopen before the morning shift. That’s the kind of question I build software to answer.
 
-## [Try the live handover on two devices](https://juniper-handover.danieloconnor1778.workers.dev/)
+## Try the demos
 
-A supervisor closes the atrium just as you’re about to tell the client it can reopen. What happens to the draft?
+**Start with [Contractor OS](https://danieloconnor-ai.github.io/contractor-os-demo/).** Play both roles in one browser. Create the quote, add the office and choose **Approve here**. If you have a phone handy, request approval there instead.
 
-Start a session on your laptop and open the read-only link on your phone. Check the draft, run the second inspection and correct the update. Watch your phone as you publish. No sign-in needed.
+Want to go straight to the numbers? [Open the profit simulator](https://danieloconnor-ai.github.io/contractor-os-demo/review.html). Settle the balance, then increase the extra hours. Watch what happens to profit even though the client has paid in full.
 
-I built this with Cloudflare Workers and D1. The server checks the wording against the latest inspection before publishing. Each session has a separate client link that expires after an hour.
+| Try a decision | First move | What to look for |
+| --- | --- | --- |
+| [Which rooms can reopen?](https://danieloconnor-ai.github.io/client-handover-portal/live.html) | Choose the live handover or a single-screen practice run. | A later inspection can change what the client should see. |
+| [Can the office book the job?](https://danieloconnor-ai.github.io/quote-revision-demo/) | Switch to Office and issue v2. As Customer, accept v1. | Booking stays on hold until the new quote is accepted. |
+| [What can I tell reception?](https://danieloconnor-ai.github.io/ai-handover-reviewer/) | Check the suggested reply before editing it. | A queued message is different from a delivered one. |
+| [What backs up this invoice?](https://helix-service-os-demo.pages.dev/) | Sign off Riverside Works and open the invoice draft. | Trace one charge to the areas completed on site. |
 
-[See the code](https://github.com/danieloconnor-ai/client-handover-portal) · [See how I tested client access](https://github.com/danieloconnor-ai/client-handover-portal/blob/main/cloud/check.cjs) · [Try the one-device portal](https://danieloconnor-ai.github.io/client-handover-portal/)
+All examples use fictional records. You can try them without installing anything. Keep real customer details out of the demos.
 
-### What happens when a customer accepts yesterday’s quote?
+## Inspect the engineering
 
-Open the customer copy, issue a revision from the office, then try to book the job against the original price. The decision history shows exactly why the office holds or releases it.
+- [Contractor OS](https://github.com/danieloconnor-ai/contractor-os-demo) — follow the job rules, sharing checks and margin calculations.
+- [Client portal](https://github.com/danieloconnor-ai/client-handover-portal) — inspect the supervisor and client roles, correction history and link expiry.
+- [Quote desk](https://github.com/danieloconnor-ai/quote-revision-demo) — compare Python and JavaScript decisions against the same cases.
+- [Handover reviewer](https://github.com/danieloconnor-ai/ai-handover-reviewer) — compare the wording checks with the evaluation records.
+- [Service OS](https://github.com/danieloconnor-ai/helix-service-os) — inspect the interface and invoice replay check.
 
-[Try the quote desk](https://danieloconnor-ai.github.io/quote-revision-demo/) · [Inspect the Python and JavaScript tests](https://github.com/danieloconnor-ai/quote-revision-demo)
+[CSV compatibility](https://danieloconnor-ai.github.io/quote-revision-demo/hotfix.html) · [Cached invoices](https://danieloconnor-ai.github.io/quote-revision-demo/rebuild.html) · [Reproducible Python builds](https://danieloconnor-ai.github.io/quote-revision-demo/reproducible-builds.html) · [Release verification](https://danieloconnor-ai.github.io/quote-revision-demo/release-evidence.html)
 
-### What can you tell reception?
-
-Write a reply using the inspection and customer notification records. Check it before and after delivery, then compare your two attempts. [Try the handover reviewer](https://danieloconnor-ai.github.io/ai-handover-reviewer/)
-
-### What work is behind an invoice?
-
-Sign off the last of three sites, open a client charge and trace it back to completed work. [Try HELIX Service OS](https://helix-service-os-demo.pages.dev/)
-
-All the demos use fictional records. If your team is re-entering the same job details across several systems, tell me where that happens.
-
-[Discuss a project with HELIX](https://helixlondon.co.uk/contact/) · [Connect on LinkedIn](https://www.linkedin.com/in/danieloconnor-ai/)
+Where does your team have to chase an answer or type the same details twice? [Tell me about the last job on LinkedIn](https://www.linkedin.com/in/danieloconnor-ai/).
